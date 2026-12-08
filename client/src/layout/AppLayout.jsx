@@ -1,5 +1,5 @@
 import React from 'react'
-import { Outlet } from 'react-router-dom'
+import { Link, Outlet } from 'react-router-dom'
 
 const AppLayout = () => {
     return (
@@ -10,7 +10,7 @@ const AppLayout = () => {
                 </div>
                 <div className="flex-none">
                     <ul className="menu menu-horizontal px-1">
-                        <li><a>Link</a></li>
+                        <li> <Link to="/feedback">Feedback</Link>  </li>
                         <li>
                             <details>
                                 <summary>Parent</summary>

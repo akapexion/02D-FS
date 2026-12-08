@@ -6,6 +6,8 @@ const feedbackRoute = express.Router();
 
 feedbackRoute.post("/addfeedback", feedbackController.addFeedback);
 
+feedbackRoute.get("/feedbacks", feedbackController.getFeedbacks);
+
 
 
 export default feedbackRoute;

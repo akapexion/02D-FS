@@ -1,13 +1,13 @@
 import React from 'react'
 import Hero from '../components/Hero'
-import FeedbackForm from '../components/FeedbackForm'
+import RecordedFeedbacks from '../components/RecordedFeedbacks'
 
 const LandingScreen = () => {
     return (
         <>
             <Hero />
 
-            <FeedbackForm/>
+            <RecordedFeedbacks />
         </>
     )
 }

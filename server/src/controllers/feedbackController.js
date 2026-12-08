@@ -14,6 +14,18 @@ const feedbackController = {
         }
         catch(err){
             console.log(err);
+            res.send({message : err});
+        }
+    },
+
+    getFeedbacks : async(req, res) => {
+        try{
+            const feedbacks = await Feedback.find();
+            res.send({message : "Feedbacks Fetching...", feedbacks });
+        }
+        catch(err){
+            console.log(err);
+            res.send({message : err});
         }
     }
 }
