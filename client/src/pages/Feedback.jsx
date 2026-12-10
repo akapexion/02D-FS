@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import axios from 'axios'
+import toast from 'react-hot-toast';
 
 const Feedback = () => {
     const [name, setName] = useState("");
@@ -19,9 +20,12 @@ const Feedback = () => {
             setName("");
             setEmail("");
             setMessage("");
+
+            toast.success(response.data.message);
         }
         catch (err) {
             console.log(err);
+            toast.error(err);
         }
 
     }

@@ -25,7 +25,7 @@ const RecordedFeedbacks = () => {
         <>
             <div className="grid md:grid-cols-3 grid-cols-1 place-items-center p-24 gap-36">
 
-                {allFeedbacks.map((af) => (
+                {allFeedbacks.length > 0 ? allFeedbacks.map((af) => (
                     <div className="card card-border bg-base-100 w-96">
                         <div className="card-body">
                             <h2 className="card-title">{af.name}</h2>
@@ -36,10 +36,9 @@ const RecordedFeedbacks = () => {
                             </div>
                         </div>
                     </div>
-                ))}
-
-
-
+                )) :
+                    <p>No Feedbacks</p>
+                }
             </div>
         </>
     )
